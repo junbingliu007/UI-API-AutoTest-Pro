@@ -4,7 +4,7 @@
 ---
 
 ## 下载源码
-[GitHub源码地址](https://github.com/junbingliu007/UI-API-AutoTest-Pro.git)
+[下载地址](https://h5.m.goofish.com/item?id=1056260991520)
 
 ## 摘要
 
